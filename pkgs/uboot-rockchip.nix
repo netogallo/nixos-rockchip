@@ -166,6 +166,7 @@ let
       filesToInstall = [ "u-boot-rockchip.bin" ];
       extraPatches = [
         ./patches/u-boot/2025.01/0001-Add-config-for-the-orangepi-5b-board.patch
+        ./patches/u-boot/2024.04/binman-importlib.patch
       ];
       env = {
         BL31 = "${pkgs-stable.armTrustedFirmwareRK3588}/bl31.elf";
