@@ -55,11 +55,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796709366,
-        "narHash": "sha256-tH1YQJ25n1aq1xM4lo9c2+ZnXCsXZJR4elU7gekr7kE=",
+        "lastModified": 1796709387,
+        "narHash": "sha256-NmVWa6/qo99k7xbu1CknuZFsfL+vru+TvOB/u9qNqNs=",
         "owner": "nabam",
         "repo": "nixos-rockchip",
-        "rev": "2feabfb6fc70c5b257d62a6f00433ef7d8417fa9",
+        "rev": "1f455d5374a0c2358cf084e57df655e94dafef1b",
         "type": "github"
       },
       "original": {
